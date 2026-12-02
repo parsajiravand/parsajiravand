@@ -62,12 +62,12 @@ these numbers stay current on their own.
 
 ## Latest from dev.to
 
-<!-- BLOG-POST-LIST:START -->- [`use&lpar;&rpar;` Breaks the Rules of Hooks on Purpose. Here&#39;s the Catch.](https://dev.to/parsajiravand/use-breaks-the-rules-of-hooks-on-purpose-heres-the-catch-2d5i) &nbsp;<sub>Nov 27, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Startup equity and big-company stability are both a bet](https://dev.to/parsajiravand/startup-equity-and-big-company-stability-are-both-a-bet-2pf4) &nbsp;<sub>Dec 2, 2026</sub>
+- [CSS mask-image Explained: Fade Edges Without Gradient Divs](https://dev.to/parsajiravand/css-mask-image-explained-fade-edges-without-gradient-divs-4d79) &nbsp;<sub>Dec 2, 2026</sub>
+- [I Stopped Asking Callers for `as const`. Const Type Parameters Do It.](https://dev.to/parsajiravand/i-stopped-asking-callers-for-as-const-const-type-parameters-do-it-35mh) &nbsp;<sub>Dec 1, 2026</sub>
+- [Next.js Response Injection: The Bug Behind CVE-2026-119348](https://dev.to/parsajiravand/nextjs-response-injection-the-bug-behind-cve-2026-119348-jan) &nbsp;<sub>Dec 1, 2026</sub>
+- [`use&lpar;&rpar;` Breaks the Rules of Hooks on Purpose. Here&#39;s the Catch.](https://dev.to/parsajiravand/use-breaks-the-rules-of-hooks-on-purpose-heres-the-catch-2d5i) &nbsp;<sub>Nov 27, 2026</sub>
 - [Template Literal Types Explained: Catching Path Typos at Compile Time](https://dev.to/parsajiravand/template-literal-types-explained-catching-path-typos-at-compile-time-4f7) &nbsp;<sub>Nov 27, 2026</sub>
-- [The negotiation doesn&#39;t start until there&#39;s an offer on paper](https://dev.to/parsajiravand/the-negotiation-doesnt-start-until-theres-an-offer-on-paper-5b3j) &nbsp;<sub>Nov 27, 2026</sub>
-- [Your WebSocket Reconnects Fine. The Messages It Missed Never Do.](https://dev.to/parsajiravand/your-websocket-reconnects-fine-the-messages-it-missed-never-do-924) &nbsp;<sub>Nov 27, 2026</sub>
-- [Next.js 16 use cache: remote vs use cache: private](https://dev.to/parsajiravand/nextjs-16-use-cache-remote-vs-use-cache-private-5amm) &nbsp;<sub>Nov 27, 2026</sub>
-- [TypeScript Type Narrowing: The Complete Guide](https://dev.to/parsajiravand/typescript-type-narrowing-the-complete-guide-52mi) &nbsp;<sub>Nov 27, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read everything on dev.to →](https://dev.to/parsajiravand)
