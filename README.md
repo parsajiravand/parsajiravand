@@ -62,12 +62,12 @@ these numbers stay current on their own.
 
 ## Latest from dev.to
 
-<!-- BLOG-POST-LIST:START -->- [Startup equity and big-company stability are both a bet](https://dev.to/parsajiravand/startup-equity-and-big-company-stability-are-both-a-bet-2pf4) &nbsp;<sub>Dec 2, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Your Static Host Can Silently Break Import Attributes](https://dev.to/parsajiravand/your-static-host-can-silently-break-import-attributes-56g3) &nbsp;<sub>Dec 3, 2026</sub>
+- [Your Toggle Switch Is Five Elements. `checkbox switch` Is One.](https://dev.to/parsajiravand/your-toggle-switch-is-five-elements-checkbox-switch-is-one-43k1) &nbsp;<sub>Dec 3, 2026</sub>
+- [`line-clamp` Is Standardized Now. No Browser Ships It By Default.](https://dev.to/parsajiravand/line-clamp-is-standardized-now-no-browser-ships-it-by-default-461p) &nbsp;<sub>Dec 2, 2026</sub>
+- [I Kept Copying Buffers to Grow Them. Resizable ArrayBuffer Fixed It.](https://dev.to/parsajiravand/i-kept-copying-buffers-to-grow-them-resizable-arraybuffer-fixed-it-457p) &nbsp;<sub>Dec 2, 2026</sub>
+- [Startup equity and big-company stability are both a bet](https://dev.to/parsajiravand/startup-equity-and-big-company-stability-are-both-a-bet-2pf4) &nbsp;<sub>Dec 2, 2026</sub>
 - [CSS mask-image Explained: Fade Edges Without Gradient Divs](https://dev.to/parsajiravand/css-mask-image-explained-fade-edges-without-gradient-divs-4d79) &nbsp;<sub>Dec 2, 2026</sub>
-- [I Stopped Asking Callers for `as const`. Const Type Parameters Do It.](https://dev.to/parsajiravand/i-stopped-asking-callers-for-as-const-const-type-parameters-do-it-35mh) &nbsp;<sub>Dec 1, 2026</sub>
-- [Next.js Response Injection: The Bug Behind CVE-2026-119348](https://dev.to/parsajiravand/nextjs-response-injection-the-bug-behind-cve-2026-119348-jan) &nbsp;<sub>Dec 1, 2026</sub>
-- [`use&lpar;&rpar;` Breaks the Rules of Hooks on Purpose. Here&#39;s the Catch.](https://dev.to/parsajiravand/use-breaks-the-rules-of-hooks-on-purpose-heres-the-catch-2d5i) &nbsp;<sub>Nov 27, 2026</sub>
-- [Template Literal Types Explained: Catching Path Typos at Compile Time](https://dev.to/parsajiravand/template-literal-types-explained-catching-path-typos-at-compile-time-4f7) &nbsp;<sub>Nov 27, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read everything on dev.to →](https://dev.to/parsajiravand)
