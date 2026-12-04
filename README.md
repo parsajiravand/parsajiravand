@@ -62,12 +62,12 @@ these numbers stay current on their own.
 
 ## Latest from dev.to
 
-<!-- BLOG-POST-LIST:START -->- [Your Static Host Can Silently Break Import Attributes](https://dev.to/parsajiravand/your-static-host-can-silently-break-import-attributes-56g3) &nbsp;<sub>Dec 3, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [NestJS 12.5 InvalidEnhancerException: Why Guards Fail at Startup](https://dev.to/parsajiravand/nestjs-125-invalidenhancerexception-why-guards-fail-at-startup-49l) &nbsp;<sub>Dec 4, 2026</sub>
+- [I Stopped Checking relatedTarget. :focus-within Does It in CSS.](https://dev.to/parsajiravand/i-stopped-checking-relatedtarget-focus-within-does-it-in-css-1n1k) &nbsp;<sub>Dec 4, 2026</sub>
+- [Your Static Host Can Silently Break Import Attributes](https://dev.to/parsajiravand/your-static-host-can-silently-break-import-attributes-56g3) &nbsp;<sub>Dec 3, 2026</sub>
 - [Your Toggle Switch Is Five Elements. `checkbox switch` Is One.](https://dev.to/parsajiravand/your-toggle-switch-is-five-elements-checkbox-switch-is-one-43k1) &nbsp;<sub>Dec 3, 2026</sub>
 - [`line-clamp` Is Standardized Now. No Browser Ships It By Default.](https://dev.to/parsajiravand/line-clamp-is-standardized-now-no-browser-ships-it-by-default-461p) &nbsp;<sub>Dec 2, 2026</sub>
 - [I Kept Copying Buffers to Grow Them. Resizable ArrayBuffer Fixed It.](https://dev.to/parsajiravand/i-kept-copying-buffers-to-grow-them-resizable-arraybuffer-fixed-it-457p) &nbsp;<sub>Dec 2, 2026</sub>
-- [Startup equity and big-company stability are both a bet](https://dev.to/parsajiravand/startup-equity-and-big-company-stability-are-both-a-bet-2pf4) &nbsp;<sub>Dec 2, 2026</sub>
-- [CSS mask-image Explained: Fade Edges Without Gradient Divs](https://dev.to/parsajiravand/css-mask-image-explained-fade-edges-without-gradient-divs-4d79) &nbsp;<sub>Dec 2, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read everything on dev.to →](https://dev.to/parsajiravand)
