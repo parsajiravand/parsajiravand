@@ -62,12 +62,12 @@ these numbers stay current on their own.
 
 ## Latest from dev.to
 
-<!-- BLOG-POST-LIST:START -->- [You&#39;re Using `rel=preload`. Your Font Downloads Twice Anyway.](https://dev.to/parsajiravand/youre-using-relpreload-your-font-downloads-twice-anyway-5aa2) &nbsp;<sub>Dec 6, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Node.js Streams Explained: The Complete Guide](https://dev.to/parsajiravand/nodejs-streams-explained-the-complete-guide-100c) &nbsp;<sub>Dec 7, 2026</sub>
+- [I Mixed Two Hex Colors and Got Mud. `oklch&lpar;&rpar;` Fixes That.](https://dev.to/parsajiravand/i-mixed-two-hex-colors-and-got-mud-oklch-fixes-that-ei5) &nbsp;<sub>Dec 7, 2026</sub>
+- [You&#39;re Using `rel=preload`. Your Font Downloads Twice Anyway.](https://dev.to/parsajiravand/youre-using-relpreload-your-font-downloads-twice-anyway-5aa2) &nbsp;<sub>Dec 6, 2026</sub>
 - [TypeScript Conditional Types Explained: The Complete Guide](https://dev.to/parsajiravand/typescript-conditional-types-explained-the-complete-guide-2h01) &nbsp;<sub>Dec 5, 2026</sub>
 - [Two `&lt;FormField&gt;`s, One `id`. `useId` Stops Them From Colliding.](https://dev.to/parsajiravand/two-s-one-id-useid-stops-them-from-colliding-182b) &nbsp;<sub>Dec 5, 2026</sub>
 - [NestJS 12.5 InvalidEnhancerException: Why Guards Fail at Startup](https://dev.to/parsajiravand/nestjs-125-invalidenhancerexception-why-guards-fail-at-startup-49l) &nbsp;<sub>Dec 4, 2026</sub>
-- [I Stopped Checking relatedTarget. :focus-within Does It in CSS.](https://dev.to/parsajiravand/i-stopped-checking-relatedtarget-focus-within-does-it-in-css-1n1k) &nbsp;<sub>Dec 4, 2026</sub>
-- [Your Static Host Can Silently Break Import Attributes](https://dev.to/parsajiravand/your-static-host-can-silently-break-import-attributes-56g3) &nbsp;<sub>Dec 3, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read everything on dev.to →](https://dev.to/parsajiravand)
