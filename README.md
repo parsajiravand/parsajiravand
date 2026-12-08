@@ -62,12 +62,12 @@ these numbers stay current on their own.
 
 ## Latest from dev.to
 
-<!-- BLOG-POST-LIST:START -->- [Node.js Streams Explained: The Complete Guide](https://dev.to/parsajiravand/nodejs-streams-explained-the-complete-guide-100c) &nbsp;<sub>Dec 7, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [The TypeScript enum Keyword Does Two Things. You Only Asked For One.](https://dev.to/parsajiravand/the-typescript-enum-keyword-does-two-things-you-only-asked-for-one-300l) &nbsp;<sub>Dec 8, 2026</sub>
+- [Next.js 16.5: use cache Survives a Deploy](https://dev.to/parsajiravand/nextjs-165-use-cache-survives-a-deploy-55m3) &nbsp;<sub>Dec 8, 2026</sub>
+- [Node.js Streams Explained: The Complete Guide](https://dev.to/parsajiravand/nodejs-streams-explained-the-complete-guide-100c) &nbsp;<sub>Dec 7, 2026</sub>
 - [I Mixed Two Hex Colors and Got Mud. `oklch&lpar;&rpar;` Fixes That.](https://dev.to/parsajiravand/i-mixed-two-hex-colors-and-got-mud-oklch-fixes-that-ei5) &nbsp;<sub>Dec 7, 2026</sub>
 - [You&#39;re Using `rel=preload`. Your Font Downloads Twice Anyway.](https://dev.to/parsajiravand/youre-using-relpreload-your-font-downloads-twice-anyway-5aa2) &nbsp;<sub>Dec 6, 2026</sub>
 - [TypeScript Conditional Types Explained: The Complete Guide](https://dev.to/parsajiravand/typescript-conditional-types-explained-the-complete-guide-2h01) &nbsp;<sub>Dec 5, 2026</sub>
-- [Two `&lt;FormField&gt;`s, One `id`. `useId` Stops Them From Colliding.](https://dev.to/parsajiravand/two-s-one-id-useid-stops-them-from-colliding-182b) &nbsp;<sub>Dec 5, 2026</sub>
-- [NestJS 12.5 InvalidEnhancerException: Why Guards Fail at Startup](https://dev.to/parsajiravand/nestjs-125-invalidenhancerexception-why-guards-fail-at-startup-49l) &nbsp;<sub>Dec 4, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read everything on dev.to →](https://dev.to/parsajiravand)
