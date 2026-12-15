@@ -62,12 +62,12 @@ these numbers stay current on their own.
 
 ## Latest from dev.to
 
-<!-- BLOG-POST-LIST:START -->- [You&#39;re doing the lead&#39;s job, and the title never came](https://dev.to/parsajiravand/youre-doing-the-leads-job-and-the-title-never-came-f47) &nbsp;<sub>Dec 9, 2026</sub>
-- [Your Smooth-Scroll JavaScript Is Dead. `scroll-behavior` Replaced It.](https://dev.to/parsajiravand/your-smooth-scroll-javascript-is-dead-scroll-behavior-replaced-it-3ij8) &nbsp;<sub>Dec 9, 2026</sub>
-- [The TypeScript enum Keyword Does Two Things. You Only Asked For One.](https://dev.to/parsajiravand/the-typescript-enum-keyword-does-two-things-you-only-asked-for-one-300l) &nbsp;<sub>Dec 8, 2026</sub>
-- [Next.js 16.5: use cache Survives a Deploy](https://dev.to/parsajiravand/nextjs-165-use-cache-survives-a-deploy-55m3) &nbsp;<sub>Dec 8, 2026</sub>
-- [Node.js Streams Explained: The Complete Guide](https://dev.to/parsajiravand/nodejs-streams-explained-the-complete-guide-100c) &nbsp;<sub>Dec 7, 2026</sub>
-- [I Mixed Two Hex Colors and Got Mud. `oklch&lpar;&rpar;` Fixes That.](https://dev.to/parsajiravand/i-mixed-two-hex-colors-and-got-mud-oklch-fixes-that-ei5) &nbsp;<sub>Dec 7, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [I Imported a Library for One Bounce. CSS linear&lpar;&rpar; Does It Alone.](https://dev.to/parsajiravand/i-imported-a-library-for-one-bounce-css-linear-does-it-alone-4d1g) &nbsp;<sub>Dec 14, 2026</sub>
+- [Your `private` Field Isn&#39;t Private. `#private` Fields Are.](https://dev.to/parsajiravand/your-private-field-isnt-private-private-fields-are-4ddb) &nbsp;<sub>Dec 14, 2026</sub>
+- [NestJS 12.6: Why Your Custom Decorator Never Ran on Fastify](https://dev.to/parsajiravand/nestjs-126-why-your-custom-decorator-never-ran-on-fastify-44i9) &nbsp;<sub>Dec 14, 2026</sub>
+- [A Response Body Can Only Be Read Once. `Response.clone&lpar;&rpar;` Fixes It.](https://dev.to/parsajiravand/a-response-body-can-only-be-read-once-responseclone-fixes-it-5b59) &nbsp;<sub>Dec 14, 2026</sub>
+- [My File List Sorts file10 Before file2. `Intl.Collator` Fixes That.](https://dev.to/parsajiravand/my-file-list-sorts-file10-before-file2-intlcollator-fixes-that-17fi) &nbsp;<sub>Dec 14, 2026</sub>
+- [CommonJS vs ESM in Node.js: The Complete Guide](https://dev.to/parsajiravand/commonjs-vs-esm-in-nodejs-the-complete-guide-3mhp) &nbsp;<sub>Dec 14, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read everything on dev.to →](https://dev.to/parsajiravand)
