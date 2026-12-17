@@ -62,12 +62,12 @@ these numbers stay current on their own.
 
 ## Latest from dev.to
 
-<!-- BLOG-POST-LIST:START -->- [I Imported a Library for One Bounce. CSS linear&lpar;&rpar; Does It Alone.](https://dev.to/parsajiravand/i-imported-a-library-for-one-bounce-css-linear-does-it-alone-4d1g) &nbsp;<sub>Dec 14, 2026</sub>
-- [Your `private` Field Isn&#39;t Private. `#private` Fields Are.](https://dev.to/parsajiravand/your-private-field-isnt-private-private-fields-are-4ddb) &nbsp;<sub>Dec 14, 2026</sub>
-- [NestJS 12.6: Why Your Custom Decorator Never Ran on Fastify](https://dev.to/parsajiravand/nestjs-126-why-your-custom-decorator-never-ran-on-fastify-44i9) &nbsp;<sub>Dec 14, 2026</sub>
-- [A Response Body Can Only Be Read Once. `Response.clone&lpar;&rpar;` Fixes It.](https://dev.to/parsajiravand/a-response-body-can-only-be-read-once-responseclone-fixes-it-5b59) &nbsp;<sub>Dec 14, 2026</sub>
-- [My File List Sorts file10 Before file2. `Intl.Collator` Fixes That.](https://dev.to/parsajiravand/my-file-list-sorts-file10-before-file2-intlcollator-fixes-that-17fi) &nbsp;<sub>Dec 14, 2026</sub>
-- [CommonJS vs ESM in Node.js: The Complete Guide](https://dev.to/parsajiravand/commonjs-vs-esm-in-nodejs-the-complete-guide-3mhp) &nbsp;<sub>Dec 14, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [I Kept Writing `catch &lpar;err: any&rpar;`. TypeScript&#39;s `unknown` Stopped Me.](https://dev.to/parsajiravand/i-kept-writing-catch-err-any-typescripts-unknown-stopped-me-4g37) &nbsp;<sub>Dec 17, 2026</sub>
+- [You said yes to a deadline you knew was wrong](https://dev.to/parsajiravand/you-said-yes-to-a-deadline-you-knew-was-wrong-20i) &nbsp;<sub>Dec 17, 2026</sub>
+- [Next.js 16.5 Go Route Handlers: What route.go Really Runs](https://dev.to/parsajiravand/nextjs-165-go-route-handlers-what-routego-really-runs-4nah) &nbsp;<sub>Dec 17, 2026</sub>
+- [Your postMessage Listener Hears From Everyone. MessageChannel Doesn&#39;t.](https://dev.to/parsajiravand/your-postmessage-listener-hears-from-everyone-messagechannel-doesnt-4di6) &nbsp;<sub>Dec 17, 2026</sub>
+- [process.loadEnvFile&lpar;&rpar; Explained: Why You Don&#39;t Need dotenv](https://dev.to/parsajiravand/processloadenvfile-explained-why-you-dont-need-dotenv-4e2j) &nbsp;<sub>Dec 17, 2026</sub>
+- [I Imported a Library for One Bounce. CSS linear&lpar;&rpar; Does It Alone.](https://dev.to/parsajiravand/i-imported-a-library-for-one-bounce-css-linear-does-it-alone-4d1g) &nbsp;<sub>Dec 14, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read everything on dev.to →](https://dev.to/parsajiravand)
