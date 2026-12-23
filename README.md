@@ -62,12 +62,12 @@ these numbers stay current on their own.
 
 ## Latest from dev.to
 
-<!-- BLOG-POST-LIST:START -->- [I Kept Writing `catch &lpar;err: any&rpar;`. TypeScript&#39;s `unknown` Stopped Me.](https://dev.to/parsajiravand/i-kept-writing-catch-err-any-typescripts-unknown-stopped-me-4g37) &nbsp;<sub>Dec 17, 2026</sub>
-- [You said yes to a deadline you knew was wrong](https://dev.to/parsajiravand/you-said-yes-to-a-deadline-you-knew-was-wrong-20i) &nbsp;<sub>Dec 17, 2026</sub>
-- [Next.js 16.5 Go Route Handlers: What route.go Really Runs](https://dev.to/parsajiravand/nextjs-165-go-route-handlers-what-routego-really-runs-4nah) &nbsp;<sub>Dec 17, 2026</sub>
-- [Your postMessage Listener Hears From Everyone. MessageChannel Doesn&#39;t.](https://dev.to/parsajiravand/your-postmessage-listener-hears-from-everyone-messagechannel-doesnt-4di6) &nbsp;<sub>Dec 17, 2026</sub>
-- [process.loadEnvFile&lpar;&rpar; Explained: Why You Don&#39;t Need dotenv](https://dev.to/parsajiravand/processloadenvfile-explained-why-you-dont-need-dotenv-4e2j) &nbsp;<sub>Dec 17, 2026</sub>
-- [I Imported a Library for One Bounce. CSS linear&lpar;&rpar; Does It Alone.](https://dev.to/parsajiravand/i-imported-a-library-for-one-bounce-css-linear-does-it-alone-4d1g) &nbsp;<sub>Dec 14, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [I Stopped Writing Custom Date Picker CSS. `showPicker&lpar;&rpar;` Replaced It.](https://dev.to/parsajiravand/i-stopped-writing-custom-date-picker-css-showpicker-replaced-it-9p5) &nbsp;<sub>Dec 23, 2026</sub>
+- [Next.js: Why You Can&#39;t Pass Functions to Client Components](https://dev.to/parsajiravand/nextjs-why-you-cant-pass-functions-to-client-components-3lnm) &nbsp;<sub>Dec 23, 2026</sub>
+- [Async/Await in JavaScript: The Complete Guide](https://dev.to/parsajiravand/asyncawait-in-javascript-the-complete-guide-eeg) &nbsp;<sub>Dec 23, 2026</sub>
+- [Your resize Listener Lies on Mobile. VisualViewport Doesn&#39;t.](https://dev.to/parsajiravand/your-resize-listener-lies-on-mobile-visualviewport-doesnt-4mam) &nbsp;<sub>Dec 23, 2026</sub>
+- [Most Projects Don&#39;t Need Jest. `node:test` Is Already There.](https://dev.to/parsajiravand/most-projects-dont-need-jest-nodetest-is-already-there-1j49) &nbsp;<sub>Dec 23, 2026</sub>
+- [I Deleted tsx From My Node Scripts. Type Stripping Replaced It.](https://dev.to/parsajiravand/i-deleted-tsx-from-my-node-scripts-type-stripping-replaced-it-2k91) &nbsp;<sub>Dec 23, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read everything on dev.to →](https://dev.to/parsajiravand)
