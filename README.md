@@ -62,12 +62,12 @@ these numbers stay current on their own.
 
 ## Latest from dev.to
 
-<!-- BLOG-POST-LIST:START -->- [I Stopped Writing Custom Date Picker CSS. `showPicker&lpar;&rpar;` Replaced It.](https://dev.to/parsajiravand/i-stopped-writing-custom-date-picker-css-showpicker-replaced-it-9p5) &nbsp;<sub>Dec 23, 2026</sub>
-- [Next.js: Why You Can&#39;t Pass Functions to Client Components](https://dev.to/parsajiravand/nextjs-why-you-cant-pass-functions-to-client-components-3lnm) &nbsp;<sub>Dec 23, 2026</sub>
-- [Async/Await in JavaScript: The Complete Guide](https://dev.to/parsajiravand/asyncawait-in-javascript-the-complete-guide-eeg) &nbsp;<sub>Dec 23, 2026</sub>
-- [Your resize Listener Lies on Mobile. VisualViewport Doesn&#39;t.](https://dev.to/parsajiravand/your-resize-listener-lies-on-mobile-visualviewport-doesnt-4mam) &nbsp;<sub>Dec 23, 2026</sub>
-- [Most Projects Don&#39;t Need Jest. `node:test` Is Already There.](https://dev.to/parsajiravand/most-projects-dont-need-jest-nodetest-is-already-there-1j49) &nbsp;<sub>Dec 23, 2026</sub>
-- [I Deleted tsx From My Node Scripts. Type Stripping Replaced It.](https://dev.to/parsajiravand/i-deleted-tsx-from-my-node-scripts-type-stripping-replaced-it-2k91) &nbsp;<sub>Dec 23, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [I Deleted better-sqlite3. `node:sqlite` Replaced It.](https://dev.to/parsajiravand/i-deleted-better-sqlite3-nodesqlite-replaced-it-4ged) &nbsp;<sub>Dec 26, 2026</sub>
+- [NestJS 12.5 WsAdapter maxPayload: Why the Default Is Now 1 MB](https://dev.to/parsajiravand/nestjs-125-wsadapter-maxpayload-why-the-default-is-now-1-mb-11kk) &nbsp;<sub>Dec 26, 2026</sub>
+- [Your Browser Waits for a Click. The Speculation Rules API Doesn&#39;t.](https://dev.to/parsajiravand/your-browser-waits-for-a-click-the-speculation-rules-api-doesnt-43l5) &nbsp;<sub>Dec 26, 2026</sub>
+- [GitHub Actions ubuntu-latest: What the Ubuntu 26 Migration Breaks](https://dev.to/parsajiravand/github-actions-ubuntu-latest-what-the-ubuntu-26-migration-breaks-lfl) &nbsp;<sub>Dec 26, 2026</sub>
+- [Browsers Already Send Sec-Fetch-Site. Most CSRF Code Ignores It.](https://dev.to/parsajiravand/browsers-already-send-sec-fetch-site-most-csrf-code-ignores-it-3lmi) &nbsp;<sub>Dec 26, 2026</sub>
+- [I Stopped Writing Custom Date Picker CSS. `showPicker&lpar;&rpar;` Replaced It.](https://dev.to/parsajiravand/i-stopped-writing-custom-date-picker-css-showpicker-replaced-it-9p5) &nbsp;<sub>Dec 23, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read everything on dev.to →](https://dev.to/parsajiravand)
