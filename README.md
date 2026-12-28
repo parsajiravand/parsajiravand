@@ -62,12 +62,12 @@ these numbers stay current on their own.
 
 ## Latest from dev.to
 
-<!-- BLOG-POST-LIST:START -->- [I Deleted better-sqlite3. `node:sqlite` Replaced It.](https://dev.to/parsajiravand/i-deleted-better-sqlite3-nodesqlite-replaced-it-4ged) &nbsp;<sub>Dec 26, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [You&#39;re Still Installing nodemon. node --watch Replaced It.](https://dev.to/parsajiravand/youre-still-installing-nodemon-node-watch-replaced-it-497b) &nbsp;<sub>Dec 28, 2026</sub>
+- [HTTP Caching Explained: The Complete Guide](https://dev.to/parsajiravand/http-caching-explained-the-complete-guide-3p49) &nbsp;<sub>Dec 28, 2026</sub>
+- [AsyncLocalStorage Explained: Request Context Without Drilling Props](https://dev.to/parsajiravand/asynclocalstorage-explained-request-context-without-drilling-props-5bp4) &nbsp;<sub>Dec 28, 2026</sub>
+- [I Deleted better-sqlite3. `node:sqlite` Replaced It.](https://dev.to/parsajiravand/i-deleted-better-sqlite3-nodesqlite-replaced-it-4ged) &nbsp;<sub>Dec 26, 2026</sub>
 - [NestJS 12.5 WsAdapter maxPayload: Why the Default Is Now 1 MB](https://dev.to/parsajiravand/nestjs-125-wsadapter-maxpayload-why-the-default-is-now-1-mb-11kk) &nbsp;<sub>Dec 26, 2026</sub>
 - [Your Browser Waits for a Click. The Speculation Rules API Doesn&#39;t.](https://dev.to/parsajiravand/your-browser-waits-for-a-click-the-speculation-rules-api-doesnt-43l5) &nbsp;<sub>Dec 26, 2026</sub>
-- [GitHub Actions ubuntu-latest: What the Ubuntu 26 Migration Breaks](https://dev.to/parsajiravand/github-actions-ubuntu-latest-what-the-ubuntu-26-migration-breaks-lfl) &nbsp;<sub>Dec 26, 2026</sub>
-- [Browsers Already Send Sec-Fetch-Site. Most CSRF Code Ignores It.](https://dev.to/parsajiravand/browsers-already-send-sec-fetch-site-most-csrf-code-ignores-it-3lmi) &nbsp;<sub>Dec 26, 2026</sub>
-- [I Stopped Writing Custom Date Picker CSS. `showPicker&lpar;&rpar;` Replaced It.](https://dev.to/parsajiravand/i-stopped-writing-custom-date-picker-css-showpicker-replaced-it-9p5) &nbsp;<sub>Dec 23, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read everything on dev.to →](https://dev.to/parsajiravand)
