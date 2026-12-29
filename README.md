@@ -62,12 +62,12 @@ these numbers stay current on their own.
 
 ## Latest from dev.to
 
-<!-- BLOG-POST-LIST:START -->- [You&#39;re Still Installing nodemon. node --watch Replaced It.](https://dev.to/parsajiravand/youre-still-installing-nodemon-node-watch-replaced-it-497b) &nbsp;<sub>Dec 28, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [One innerHTML Line Undoes Sanitizers. Trusted Types Won&#39;t Allow It.](https://dev.to/parsajiravand/one-innerhtml-line-undoes-sanitizers-trusted-types-wont-allow-it-16b2) &nbsp;<sub>Dec 29, 2026</sub>
+- [Next.js 16: cookies&lpar;&rpar; and headers&lpar;&rpar; Lose Their Sync Escape Hatch](https://dev.to/parsajiravand/nextjs-16-cookies-and-headers-lose-their-sync-escape-hatch-462h) &nbsp;<sub>Dec 29, 2026</sub>
+- [You&#39;re Still Installing nodemon. node --watch Replaced It.](https://dev.to/parsajiravand/youre-still-installing-nodemon-node-watch-replaced-it-497b) &nbsp;<sub>Dec 28, 2026</sub>
 - [HTTP Caching Explained: The Complete Guide](https://dev.to/parsajiravand/http-caching-explained-the-complete-guide-3p49) &nbsp;<sub>Dec 28, 2026</sub>
 - [AsyncLocalStorage Explained: Request Context Without Drilling Props](https://dev.to/parsajiravand/asynclocalstorage-explained-request-context-without-drilling-props-5bp4) &nbsp;<sub>Dec 28, 2026</sub>
 - [I Deleted better-sqlite3. `node:sqlite` Replaced It.](https://dev.to/parsajiravand/i-deleted-better-sqlite3-nodesqlite-replaced-it-4ged) &nbsp;<sub>Dec 26, 2026</sub>
-- [NestJS 12.5 WsAdapter maxPayload: Why the Default Is Now 1 MB](https://dev.to/parsajiravand/nestjs-125-wsadapter-maxpayload-why-the-default-is-now-1-mb-11kk) &nbsp;<sub>Dec 26, 2026</sub>
-- [Your Browser Waits for a Click. The Speculation Rules API Doesn&#39;t.](https://dev.to/parsajiravand/your-browser-waits-for-a-click-the-speculation-rules-api-doesnt-43l5) &nbsp;<sub>Dec 26, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read everything on dev.to →](https://dev.to/parsajiravand)
