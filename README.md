@@ -62,12 +62,12 @@ these numbers stay current on their own.
 
 ## Latest from dev.to
 
-<!-- BLOG-POST-LIST:START -->- [One innerHTML Line Undoes Sanitizers. Trusted Types Won&#39;t Allow It.](https://dev.to/parsajiravand/one-innerhtml-line-undoes-sanitizers-trusted-types-wont-allow-it-16b2) &nbsp;<sub>Dec 29, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [Nobody appointed you the bottleneck, you just became one](https://dev.to/parsajiravand/nobody-appointed-you-the-bottleneck-you-just-became-one-1dad) &nbsp;<sub>Dec 30, 2026</sub>
+- [React in 2027: Start From Scratch the Right Way &lpar;+ Cheat Sheet&rpar;](https://dev.to/parsajiravand/react-in-2027-start-from-scratch-the-right-way-cheat-sheet-30b7) &nbsp;<sub>Dec 30, 2026</sub>
+- [Idempotency Keys: Making a Retry Safe to Repeat](https://dev.to/parsajiravand/idempotency-keys-making-a-retry-safe-to-repeat-326l) &nbsp;<sub>Dec 30, 2026</sub>
+- [One innerHTML Line Undoes Sanitizers. Trusted Types Won&#39;t Allow It.](https://dev.to/parsajiravand/one-innerhtml-line-undoes-sanitizers-trusted-types-wont-allow-it-16b2) &nbsp;<sub>Dec 29, 2026</sub>
 - [Next.js 16: cookies&lpar;&rpar; and headers&lpar;&rpar; Lose Their Sync Escape Hatch](https://dev.to/parsajiravand/nextjs-16-cookies-and-headers-lose-their-sync-escape-hatch-462h) &nbsp;<sub>Dec 29, 2026</sub>
 - [You&#39;re Still Installing nodemon. node --watch Replaced It.](https://dev.to/parsajiravand/youre-still-installing-nodemon-node-watch-replaced-it-497b) &nbsp;<sub>Dec 28, 2026</sub>
-- [HTTP Caching Explained: The Complete Guide](https://dev.to/parsajiravand/http-caching-explained-the-complete-guide-3p49) &nbsp;<sub>Dec 28, 2026</sub>
-- [AsyncLocalStorage Explained: Request Context Without Drilling Props](https://dev.to/parsajiravand/asynclocalstorage-explained-request-context-without-drilling-props-5bp4) &nbsp;<sub>Dec 28, 2026</sub>
-- [I Deleted better-sqlite3. `node:sqlite` Replaced It.](https://dev.to/parsajiravand/i-deleted-better-sqlite3-nodesqlite-replaced-it-4ged) &nbsp;<sub>Dec 26, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read everything on dev.to →](https://dev.to/parsajiravand)
