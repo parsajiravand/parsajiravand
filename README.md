@@ -62,12 +62,12 @@ these numbers stay current on their own.
 
 ## Latest from dev.to
 
-<!-- BLOG-POST-LIST:START -->- [Nobody appointed you the bottleneck, you just became one](https://dev.to/parsajiravand/nobody-appointed-you-the-bottleneck-you-just-became-one-1dad) &nbsp;<sub>Dec 30, 2026</sub>
+<!-- BLOG-POST-LIST:START -->- [NestJS 12.7: Why exclude&lpar;&rpar; Stopped Matching Your Routes](https://dev.to/parsajiravand/nestjs-127-why-exclude-stopped-matching-your-routes-44p9) &nbsp;<sub>Jan 1, 2027</sub>
+- [Your Breakpoints Leave a Gap at 767.98px. Range Syntax Closes It.](https://dev.to/parsajiravand/your-breakpoints-leave-a-gap-at-76798px-range-syntax-closes-it-31jk) &nbsp;<sub>Jan 1, 2027</sub>
+- [Nuxt in 2027: Get Ready for Nuxt 5 Without a Rewrite &lpar;+ Cheat Sheet&rpar;](https://dev.to/parsajiravand/nuxt-in-2027-get-ready-for-nuxt-5-without-a-rewrite-cheat-sheet-1235) &nbsp;<sub>Jan 1, 2027</sub>
+- [Graceful Shutdown in Node.js: Why Rolling Deploys Drop Requests](https://dev.to/parsajiravand/graceful-shutdown-in-nodejs-why-rolling-deploys-drop-requests-1d36) &nbsp;<sub>Jan 1, 2027</sub>
+- [Nobody appointed you the bottleneck, you just became one](https://dev.to/parsajiravand/nobody-appointed-you-the-bottleneck-you-just-became-one-1dad) &nbsp;<sub>Dec 30, 2026</sub>
 - [React in 2027: Start From Scratch the Right Way &lpar;+ Cheat Sheet&rpar;](https://dev.to/parsajiravand/react-in-2027-start-from-scratch-the-right-way-cheat-sheet-30b7) &nbsp;<sub>Dec 30, 2026</sub>
-- [Idempotency Keys: Making a Retry Safe to Repeat](https://dev.to/parsajiravand/idempotency-keys-making-a-retry-safe-to-repeat-326l) &nbsp;<sub>Dec 30, 2026</sub>
-- [One innerHTML Line Undoes Sanitizers. Trusted Types Won&#39;t Allow It.](https://dev.to/parsajiravand/one-innerhtml-line-undoes-sanitizers-trusted-types-wont-allow-it-16b2) &nbsp;<sub>Dec 29, 2026</sub>
-- [Next.js 16: cookies&lpar;&rpar; and headers&lpar;&rpar; Lose Their Sync Escape Hatch](https://dev.to/parsajiravand/nextjs-16-cookies-and-headers-lose-their-sync-escape-hatch-462h) &nbsp;<sub>Dec 29, 2026</sub>
-- [You&#39;re Still Installing nodemon. node --watch Replaced It.](https://dev.to/parsajiravand/youre-still-installing-nodemon-node-watch-replaced-it-497b) &nbsp;<sub>Dec 28, 2026</sub>
 <!-- BLOG-POST-LIST:END -->
 
 📖 [Read everything on dev.to →](https://dev.to/parsajiravand)
